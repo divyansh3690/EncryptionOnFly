@@ -70,7 +70,7 @@ api_key = secrets.token_hex(32)
 
  
 # print(test_key,"is here")
-obj=EConFly("http://192.168.1.132:8200","")
+obj=EConFly("","")
 print(obj)
 print(obj.verify_connection())
 print(obj.create_key("Certsecure")) # 
